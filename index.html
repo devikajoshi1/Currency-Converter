@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Currency Converter</title>
+</head>
+
+<body>
+
+   <div class="container">
+    <h2>Currency Convertor</h2>
+ 
+    <!-- From row -->
+    <div class="row">
+      <input type="number" id="amount" value="100" min="0" oninput="convert()" />
+      <select id="from" onchange="convert()">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="GBP">GBP</option>
+        <option value="INR">INR</option>
+        <option value="JPY">JPY</option>
+        <option value="AUD">AUD</option>
+        <option value="CAD">CAD</option>
+        <option value="AED">AED</option>
+      </select>
+    </div>
+ 
+    <!-- Swap button -->
+    <div class="swap-wrap">
+      <button id="swapBtn" onclick="swap()">⇅</button>
+    </div>
+ 
+    <!-- To row -->
+    <div class="row">
+      <span class="result" id="result">...</span>
+      <select id="to" onchange="convert()">
+        <option value="USD">USD</option>
+        <option value="EUR">EUR</option>
+        <option value="GBP">GBP</option>
+        <option value="INR" selected>INR</option>
+        <option value="JPY">JPY</option>
+        <option value="AUD">AUD</option>
+        <option value="CAD">CAD</option>
+        <option value="AED">AED</option>
+      </select>
+    </div>
+ 
+    <div class="error" id="error"></div>
+  </div>
+ 
+    <script src="script.js"></script>
+
+</body>
+
+</html>
